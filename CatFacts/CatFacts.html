@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Cat Facts</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="CatFacts.css">
+
+    <script src="CatFacts.js"></script>
+</head>
+
+<body>
+    <h1>Random Cat Facts</h1>
+
+    <div class="myflexboxRow">
+
+        <div class="myflexboxColumn">
+            <h2>Press here to get a new cat fact!</h2>
+
+            <label for="language">Select a language:</label>
+
+            <select id="language" class="form-select">
+                <option value="eng-us">English</option>
+                <option value="ger-de">German</option>
+                <option value="esp-es">Spanish</option>
+                <option value="ita-it">Italian</option>
+                <option value="zho-tw">Chinese</option>
+            </select>
+
+            <br>
+
+            <input 
+                type="button" 
+                class="btn btn-primary" 
+                value="Get new cat fact" 
+                onclick="getCatFact()">
+        </div>
+
+        <div class="myflexboxColumn">
+            <h2>Cat Fact</h2>
+            <p id="myCatFact"></p>
+        </div>
+
+    </div>
+</body>
+</html>
+

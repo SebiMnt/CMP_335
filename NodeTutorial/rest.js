@@ -4,11 +4,11 @@ const app = express();
 app.use(express.json());
 
 const courses = [
-    { id: 1, name: 'course1' },
-    { id: 2, name: 'course2' },
-    { id: 3, name: 'course3' },
-    { id: 4, name: 'course4' },
-    { id: 5, name: 'course5' }
+    { id: 1, name: 'course1', grade: 'A', credits: 3},
+    { id: 2, name: 'course2', grade: 'B', credits: 2},
+    { id: 3, name: 'course3', grade: 'C', credits: 1},
+    { id: 4, name: 'course4', grade: 'D', credits: 5},
+    { id: 5, name: 'course5', grade: 'F', credits: 4}
 ];
 
 app.get('/', (req, res) => {
@@ -43,7 +43,9 @@ app.post('/api/courses', (req, res) => {
 
     const course = {
         id: courses.length + 1,
-        name: req.body.name
+        name: req.body.name,
+        grade: req.body.grade,
+        credits: req.body.credits
     };
 
     courses.push(course);
